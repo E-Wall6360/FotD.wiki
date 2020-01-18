@@ -12,6 +12,8 @@ Welcome to the Future of the Doomed wiki!
 
 * 2000 scenario
 
+
+
 **Discord**
 
 https://discord.gg/uTkFKPx
