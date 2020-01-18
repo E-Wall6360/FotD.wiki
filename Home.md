@@ -10,7 +10,9 @@ Welcome to the Future of the Doomed wiki!
 
 * sort out weather and snow
 
-* add some trees
+* add some trees to the map
+
+* new custom tech tree
 
 * custom focus trees, events, parties and leaders
 
