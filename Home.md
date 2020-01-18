@@ -8,7 +8,9 @@ Welcome to the Future of the Doomed wiki!
 
 * add all the air and naval regions
 
-* sort out weather
+* sort out weather and snow
+
+* trees
 
 * custom focus trees, events, parties and leaders
 
